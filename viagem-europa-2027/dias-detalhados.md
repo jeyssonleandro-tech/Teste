@@ -89,8 +89,33 @@ Observações:
 
 ---
 
-## Ter 01/06 — Zurique → Paris (em análise)
+## Paris — 3 noites (01, 02 e 03/06), saída para Londres na sex 04/06
 
-TGV Lyria direto Zürich HB → Paris Gare de Lyon (~4h): partidas às 06:59 (TGV 9206) e 09:34 (TGV 9210),
-entre outras ao longo do dia. Wallisellen → Zürich HB: S8 ou S14, ~10 min.
-Comparação de preços e recomendação na conversa de 15/12/2026.
+Decisões: TGV Lyria (escolhido); Disney em 1 dia com os 2 parques; Paris passa de 4 para 3 noites.
+Câmbio €1 ≈ R$ 6,01. Preços 2027 já publicados: metrô e Torre Eiffel. Disney e Louvre: preços de 2026.
+
+| Dia | Programa | Transporte |
+|---|---|---|
+| Ter 01/06 | Chegada ~11:00, Torre Eiffel e Sena | S8/S14 Wallisellen → Zürich HB (~10 min) · TGV Lyria 06:59 Zürich HB → Paris Gare de Lyon (~4h). Alternativa: 09:34 → ~13:40 |
+| Qua 02/06 | Disneyland Park + Disney Adventure World (ex-Walt Disney Studios), 1 dia | RER A até Marne-la-Vallée–Chessy (~40 min), bilhete comum de metrô/RER |
+| Qui 03/06 | Louvre (fecha às terças; quinta abre) + Montmartre/Sacré-Cœur | metrô |
+| Sex 04/06 | Saída para Londres (Eurostar, Gare du Nord) | metrô até Gare du Nord |
+
+### Custos (6 adultos)
+
+| Item | Por pessoa (€) | Por pessoa (R$) | Grupo (R$) |
+|---|---|---|---|
+| TGV Lyria Zurique → Paris (reserva) | — | 450 | 2.700 |
+| Hospedagem 3 noites (Airbnb 3 quartos, €300–400/noite) | 150 a 200 | 902 a 1.202 (méd. 1.037) | 5.410 a 7.210 (méd. 6.220) |
+| Taxa de estadia (~€4–8 por pessoa/noite) | 12 a 24 | 72 a 144 (méd. 108) | 430 a 865 (méd. 650) |
+| Metrô/RER avulso (~9 viagens × €2,60 + cartão Navigo Easy €2) | 25,40 | 153 | 916 |
+| Disney 1 dia, 2 parques (ingresso com data; €114–185) | 114 a 185 (méd. 140) | 685 a 1.112 (méd. 841) | 4.110 a 6.670 (méd. 5.050) |
+| Torre Eiffel 2º andar por elevador (2027) | 24,10 | 145 | 870 |
+| Louvre (tarifa para quem não é da UE, desde jan/2026) | 32 | 192 | 1.154 |
+| Alimentação (01: €25 · 02 Disney: €40 · 03: €32 · 04 café: €8) | 78 a 132 (méd. 105) | 469 a 793 (méd. 631) | 2.810 a 4.760 (méd. 3.790) |
+| **Total Paris** | | **3.068 a 4.191 (méd. 3.557)** | **18.410 a 25.150 (méd. 21.340)** |
+
+Opcionais: topo da Torre Eiffel por elevador €37,70 (+€13,60 sobre o 2º andar); passeio de barco no Sena ~€17.
+Navigo Semaine (€33,40 + cartão €5) não compensa: ~9 viagens avulsas saem mais barato.
+
+Em aberto: com Paris em 3 noites, sobra 1 noite entre Londres (04/06) e Barcelona (até 07/06).
