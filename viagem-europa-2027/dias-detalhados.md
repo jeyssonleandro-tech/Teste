@@ -118,4 +118,78 @@ Câmbio €1 ≈ R$ 6,01. Preços 2027 já publicados: metrô e Torre Eiffel. Di
 Opcionais: topo da Torre Eiffel por elevador €37,70 (+€13,60 sobre o 2º andar); passeio de barco no Sena ~€17.
 Navigo Semaine (€33,40 + cartão €5) não compensa: ~9 viagens avulsas saem mais barato.
 
-Em aberto: com Paris em 3 noites, sobra 1 noite entre Londres (04/06) e Barcelona (até 07/06).
+Decidido: a noite que sobrou vai para Barcelona (3 noites: 05, 06 e 07/06). Londres fica com 1 dia inteiro e 1 noite.
+
+---
+
+## Sex 04/06 — Paris → Londres, dia inteiro em Londres (1 noite)
+
+Câmbio £1 ≈ R$ 7,02 · €1 ≈ R$ 6,01. Londres fica 1 hora atrás de Paris.
+
+| Horário (local) | Programa | Transporte |
+|---|---|---|
+| ~05:45 | Saída da hospedagem em Paris | metrô até Paris Gare du Nord (abre ~05:30) |
+| ~07:00–07:15 → ~08:30 | Eurostar Paris Gare du Nord → London St Pancras (2h15) | chegar 60–90 min antes (saída do Schengen + controle britânico na própria estação) |
+| ~09:00 | Deixar mochilas no hotel (região King's Cross/St Pancras) | a pé |
+| ~10:45 | Troca da Guarda no Palácio de Buckingham (11:00; conferir calendário) | metrô |
+| ~12:00 | St James's Park → Westminster, Big Ben → London Eye | a pé |
+| ~14:30 | Borough Market (almoço) → Tower Bridge e Torre de Londres por fora | a pé / metrô |
+| ~17:30 | British Museum (sexta abre até 20:30) ou National Gallery (sexta até 21:00), grátis | metrô |
+
+Alternativas Paris → Londres:
+- Avião (CDG/Orly → Heathrow/Gatwick): ~€60–150 + transfers + 2h de aeroporto; ~4h30 porta a porta. Mais caro, não mais rápido.
+- Ônibus noturno (FlixBus/BlaBlaCar, ~8h, ~€25–50): o mais barato e economiza a 3ª noite em Paris
+  (~R$ 565 por pessoa), mas é noite mal dormida depois do Louvre e chegada exausta. Não recomendado.
+
+### Custos (6 adultos)
+
+| Item | Por pessoa | Grupo |
+|---|---|---|
+| Eurostar Standard (€55–90; a partir de €44 bem cedo) | R$ 331 a 541 (méd. 433) | R$ 1.983 a 3.245 (méd. 2.596) |
+| Hotel 1 noite, 3 quartos duplos (£260–430 o grupo) | R$ 304 a 503 (méd. 386) | R$ 1.825 a 3.019 (méd. 2.317) |
+| Transporte em Londres (cartão por aproximação, teto diário £8,90 + ~£3 no sábado) | R$ 84 | R$ 501 |
+| Alimentação (sexta £45 + café de sábado £8; faixa £38–63) | R$ 267 a 442 (méd. 372) | R$ 1.600 a 2.654 (méd. 2.232) |
+| London Eye (a partir de £29; £26–35 conforme data) | R$ 183 a 246 (méd. 204) | R$ 1.095 a 1.474 (méd. 1.221) |
+| Grátis: British Museum, National Gallery, Troca da Guarda, Westminster, Borough Market, Tower Bridge | — | — |
+| **Total Londres (com Eurostar)** | **R$ 1.169 a 1.816 (méd. 1.479)** | **R$ 7.010 a 10.890 (méd. 8.870)** |
+
+Fora deste total: autorização eletrônica de entrada no Reino Unido (ETA), £20 por pessoa (R$ 140), já na linha de autorizações do orçamento.
+Opcionais: Abadia de Westminster (~£30), Torre de Londres (~£35).
+
+---
+
+## Sáb 05/06 — Londres → Barcelona
+
+| Horário (local) | Programa | Transporte |
+|---|---|---|
+| ~07:30 | Café e saída do hotel | metrô até London Bridge ou Victoria |
+| ~08:00 → ~08:35 | Trem até o aeroporto de Gatwick | Southern/Thameslink (fim de semana = tarifa fora de pico). Evitar a catraca do Gatwick Express em Victoria, que cobra mais |
+| ~10:00 → ~13:00 | Voo Gatwick → Barcelona (~2h; Barcelona +1h) | easyJet ou Vueling |
+| ~13:45 | Aeroporto → centro | Aerobús até Plaça Catalunya (~35 min) ou metrô L9 Sud |
+
+Bagagem: as mochilas de viagem quase certamente passam do tamanho grátis (easyJet 45×36×20 cm; Vueling 40×30×20 cm).
+Comprar a mala de cabine junto com a passagem: easyJet £23–45 (média £30); Vueling a partir de ~€10 online.
+No portão sai €60–140. Comparar com British Airways (Heathrow/Gatwick), que já inclui mala de cabine na tarifa básica.
+
+Alternativa: trem (Eurostar até Paris + TGV/Renfe até Barcelona), ~10–11h e €150–300 por pessoa. Não compensa.
+
+### Custos (6 adultos)
+
+| Item | Por pessoa | Grupo |
+|---|---|---|
+| Voo Gatwick → Barcelona (tarifa £30–110, méd. £65) | R$ 211 a 772 (méd. 456) | R$ 1.264 a 4.633 (méd. 2.738) |
+| Mala de cabine comprada online (£23–45, méd. £30) | R$ 161 a 316 (méd. 211) | R$ 969 a 1.895 (méd. 1.264) |
+| Trem até Gatwick (Southern/Thameslink £10,70; Gatwick Express ~£20) | R$ 75 a 140 (méd. 75) | R$ 450 a 842 (méd. 450) |
+| Aeroporto de Barcelona → centro (Aerobús €7,45; metrô L9 €5,90) | R$ 35 a 45 (méd. 45) | R$ 213 a 269 (méd. 269) |
+| **Total do trecho** | **R$ 482 a 1.273 (méd. 787)** | **R$ 2.896 a 7.639 (méd. 4.721)** |
+
+---
+
+## Resumo do bloco Paris → Londres → Barcelona (sex 04 e sáb 05/06)
+
+| | Por pessoa | Grupo (6) |
+|---|---|---|
+| Faixa | R$ 1.651 a 3.089 | R$ 9.906 a 18.534 |
+| **Médio** | **R$ 2.266** | **R$ 13.596** |
+
+Barcelona: 3 noites (05, 06 e 07/06) — detalhar na próxima etapa.
