@@ -192,4 +192,36 @@ Alternativa: trem (Eurostar até Paris + TGV/Renfe até Barcelona), ~10–11h e 
 | Faixa | R$ 1.651 a 3.089 | R$ 9.906 a 18.534 |
 | **Médio** | **R$ 2.266** | **R$ 13.596** |
 
-Barcelona: 3 noites (05, 06 e 07/06) — detalhar na próxima etapa.
+---
+
+## Barcelona — 3 noites (sáb 05, dom 06 e seg 07/06), saída ter 08/06 para Zurique
+
+Câmbio €1 ≈ R$ 6,01. Preços oficiais de 2026; Barcelona reajusta transporte em 4,2% a partir de 01/01/2027
+e a taxa turística municipal sobe ~€1 por ano até 2029.
+
+| Dia | Programa | Transporte |
+|---|---|---|
+| Sáb 05/06 | Chegada ~13:00 · check-in · Las Ramblas, Mercado da Boqueria, Bairro Gótico, Catedral por fora | Aerobús aeroporto → Plaça Catalunya (~35 min) |
+| Dom 06/06 | Manhã: Barceloneta e Port Vell · tarde: Montjuïc (passeio grátis) ou Park Güell (opcional) | metrô/ônibus (T-casual) |
+| Seg 07/06 | 09:00 Sagrada Família (1º horário) · Passeig de Gràcia (Casa Batlló e La Pedrera por fora) · tarde: Camp Nou por fora + loja do Barça | metrô (T-casual) |
+| Ter 08/06 | Cedo: Aerobús até o aeroporto · voo para Zurique (custo no trecho seguinte) | Aerobús |
+
+Sagrada Família no domingo só abre às 10:30 (missas pela manhã), por isso fica na segunda.
+
+### Custos (6 adultos)
+
+| Item | Por pessoa (€) | Por pessoa (R$) | Grupo (R$) |
+|---|---|---|---|
+| Hospedagem 3 noites, apartamento 3 quartos (€300–480/noite o grupo) | 150 a 240 | 902 a 1.442 (méd. 1.142) | 5.410 a 8.650 (méd. 6.850) |
+| Taxa turística (apartamento ~€10,50–13,50 por pessoa/noite em 2027) | 31,50 a 40,50 | 189 a 243 (méd. 216) | 1.136 a 1.460 (méd. 1.298) |
+| T-casual, 10 viagens zona 1 (€13 em 2026; ~€13,55 em 2027) | 13,55 | 81 | 489 |
+| Aerobús até o aeroporto na terça (€7,45) | 7,45 | 45 | 269 |
+| Alimentação (sáb €25 · dom €32 · seg €32 · café ter €7; faixa €70–123) | 70 a 123 (méd. 96) | 421 a 739 (méd. 577) | 2.524 a 4.435 (méd. 3.462) |
+| Sagrada Família, entrada básica com audioguia no app (oficial) | 26 | 156 | 938 |
+| Camp Nou por fora, loja do Barça, Ramblas, Gótico, Boqueria, Barceloneta, Montjuïc | grátis | — | — |
+| **Total Barcelona** | | **1.794 a 2.706 (méd. 2.217)** | **10.764 a 16.236 (méd. 13.302)** |
+
+Já contado no trecho anterior: Aerobús de chegada (R$ 45 por pessoa).
+Opcionais: Park Güell €18 (R$ 108 por pessoa, R$ 649 o grupo); torres da Sagrada Família +€10 (R$ 60 por pessoa);
+Casa Batlló por dentro ~€35+ (preço dinâmico).
+Dica: hotel 3★ paga taxa turística menor que apartamento — comparar o preço final com a taxa.
