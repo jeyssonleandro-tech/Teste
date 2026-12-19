@@ -280,21 +280,35 @@ Sem o voo, os gastos na Suíça nesses dois dias ficam em ~CHF 106,80 por pessoa
 
 ---
 
-## Itália — qua 09/06 a ter 15/06 (Roma 2 noites, Florença 3 noites, Mestre 1 noite)
+## Itália — qua 09/06 a seg 14/06 (Roma 2 noites, Florença 3 noites, Veneza/Mestre 1 noite)
 
 Câmbio €1 ≈ R$ 6,01. Preços de 2026 (os de 2027 ainda não saíram), salvo indicação.
-Roteiro mantido como decidido: Vaticano + Coliseu; Florença como base com day trips a Pisa e Cinque Terre;
-Milão pela manhã e Veneza à tarde, dormindo em Mestre.
+Os trens italianos de junho/2027 ainda não estão à venda (abrem ~4 meses antes): horários abaixo são aproximados,
+pela frequência habitual das linhas. Reservar Vaticano, Coliseu, Torre de Pisa e Via dell'Amore assim que abrirem.
+Se o grupo escolher a Opção A do Bernina Express, Milão e Veneza trocam de dia (ver seção do Bernina);
+os passeios e custos de cada cidade continuam os mesmos.
 
-### Roma — qua 09 e qui 10/06
+### Roma — qua 09 e qui 10/06 (2 noites)
 
-| Dia | Programa | Transporte |
+| Horário | Programa | Transporte / observação |
 |---|---|---|
-| Qua 09/06 | Voo Zurique → Roma Fiumicino pela manhã · check-in · Fontana di Trevi, Panteão, Piazza Navona (a pé) | Swiss ou ITA (incluem mala de mão) · Leonardo Express Fiumicino → Termini (32 min) |
-| Qui 10/06 | Museus Vaticanos + Capela Sistina (manhã) · Basílica de São Pedro (grátis) · Coliseu, Fórum e Palatino (tarde) | metrô (bilhete avulso BIT) |
-| Sex 11/06 | Café e trem para Florença | Frecciarossa/Italo Termini → Firenze SMN (1h30) |
-
-Trem Zurique → Roma (via Milão) leva 6h20–7h e custa ~€97–118: não compensa contra o voo (~1h30).
+| **Qua 09/06** | | |
+| ~07:30 → ~09:10 | Voo Zurique → Roma Fiumicino (~1h35) | Swiss ou ITA (incluem mala de mão); escolher saída até ~08:30 |
+| ~09:45 → 10:20 | Fiumicino → Roma Termini | Leonardo Express, sem paradas, a cada 15 min, 32 min |
+| ~11:00 | Deixar mochilas na hospedagem (região Termini/Monti; check-in costuma ser às 15h) | a pé |
+| ~13:00 | Almoço | — |
+| ~14:30 | Fontana di Trevi (acesso à área junto à fonte: €2, 9h–22h, pagamento com cartão) | metrô A Termini → Barberini (2 paradas) |
+| ~15:30 | Panteão (€5) → Piazza Navona (grátis) | a pé |
+| ~19:00 | Jantar em Campo de' Fiori ou Trastevere | a pé / ônibus |
+| **Qui 10/06** | | |
+| ~07:30 | Termini → Vaticano | metrô A Termini → Ottaviano (~15 min) |
+| 08:00 → 11:00 | Museus Vaticanos + Capela Sistina (abre seg–sáb; fecha aos domingos) | ombros e joelhos cobertos (vale também para São Pedro) |
+| ~11:30 → 13:00 | Praça e Basílica de São Pedro (grátis; fila de segurança 30–60 min) | a pé |
+| ~13:00 | Almoço em Borgo/Prati | — |
+| ~14:30 | Vaticano → Coliseu | metrô A Ottaviano → Termini, troca para B → Colosseo (~25 min) |
+| ~15:00 → 18:30 | Coliseu (horário marcado) → Fórum Romano e Palatino (mesmo ingresso, vale 24h) | a pé |
+| ~19:00 | Jantar no bairro Monti | a pé |
+| **Sex 11/06** | Café e trem para Florença ~09:00 | metrô até Termini |
 
 | Item | Por pessoa (€) | Por pessoa (R$) | Grupo (R$) |
 |---|---|---|---|
@@ -302,23 +316,46 @@ Trem Zurique → Roma (via Milão) leva 6h20–7h e custa ~€97–118: não com
 | Leonardo Express Fiumicino → Termini | 14 | 84 | 505 |
 | Hospedagem 2 noites, apartamento 3 quartos (€230–370/noite o grupo) | 77 a 123 (méd. 100) | 461 a 741 (méd. 601) | 2.765 a 4.447 (méd. 3.606) |
 | Taxa de estadia (aluguel de temporada €5–6 por pessoa/noite) | 10 a 12 | 60 a 72 | 361 a 433 |
-| Metrô/ônibus avulso (~5 viagens × BIT €1,50; pode subir para €2) | 7,50 a 10 | 45 a 60 | 270 a 361 |
+| Metrô avulso (~5 viagens × BIT €1,50; pode subir para €2) | 7,50 a 10 | 45 a 60 | 270 a 361 |
+| Fontana di Trevi (área junto à fonte, desde fev/2026) | 2 | 12 | 72 |
+| Panteão | 5 | 30 | 180 |
 | Museus Vaticanos + Capela Sistina (€20 + €5 reserva online) | 25 | 150 | 901 |
 | Coliseu + Fórum + Palatino (24h; €18, alguns sites citam €25) | 18 a 25 | 108 a 150 | 649 a 901 |
+| Basílica de São Pedro, Piazza Navona | grátis | — | — |
 | Alimentação (qua €25 · qui €33 · café sex €7; faixa €50–85) | 65 | 301 a 511 (méd. 391) | 1.803 a 3.065 (méd. 2.344) |
-| **Total Roma** | | **1.570 a 2.549 (méd. 1.962)** | **9.420 a 15.294 (méd. 11.772)** |
+| **Total Roma** | | **1.612 a 2.591 (méd. 2.004)** | **9.672 a 15.546 (méd. 12.024)** |
 
-Passe de 48h (€15) não compensa: ~5 viagens avulsas saem pela metade. Basílica de São Pedro é grátis.
+Passe de 48h (€15) não compensa: ~5 viagens avulsas saem pela metade.
+Trem Zurique → Roma (via Milão) leva 6h20–7h e custa ~€97–118: não compensa contra o voo.
 
-### Florença + Pisa + Cinque Terre — sex 11, sáb 12 e dom 13/06
+### Florença + Pisa + Cinque Terre — sex 11, sáb 12 e dom 13/06 (3 noites)
 
-| Dia | Programa | Transporte |
+| Horário | Programa | Transporte / observação |
 |---|---|---|
-| Sex 11/06 | Chegada ~10:30 · Duomo (entrada grátis na catedral), Ponte Vecchio, Piazza della Signoria | a pé |
-| Sáb 12/06 | Day trip a Pisa: Torre (horário marcado) e Catedral · volta a Florença à tarde | regional Firenze SMN ↔ Pisa Centrale (~1h) |
-| Dom 13/06 | Day trip a Cinque Terre: primeiro trem, trilha Monterosso–Vernazza, vilas · volta à noite | regional Firenze ↔ La Spezia (2h20–3h) + trens locais com a Cinque Terre Card |
-
-Domingo em meados de junho cai em alta temporada (faixa vermelha) no calendário do parque.
+| **Sex 11/06 — Florença** | | |
+| ~09:00 → ~10:30 | Roma Termini → Firenze Santa Maria Novella (1h31) | Frecciarossa ou Italo, partidas a cada 15–30 min |
+| ~10:45 | Mochilas na hospedagem (ou guarda-volumes da estação) | a pé |
+| ~11:15 | Duomo (catedral com entrada grátis, seg–sáb ~10:15–15:45; fila) | cúpula, Campanário e Batistério são pagos (opcionais) |
+| ~13:00 | Almoço no Mercato Centrale | a pé |
+| ~14:30 | Piazza della Signoria, Palazzo Vecchio por fora, Ponte Vecchio | a pé |
+| ~19:00 | Pôr do sol no Piazzale Michelangelo (grátis) | a pé, ~25 min de subida |
+| **Sáb 12/06 — Pisa** | | |
+| ~09:00 → ~10:00 | Firenze SMN → Pisa Centrale | trem regional, a cada ~30 min, 50–80 min |
+| ~10:00 → 10:30 | Estação → Piazza dei Miracoli pelo centro (Corso Italia, Ponte di Mezzo) | a pé, ~25 min (grátis) |
+| ~11:00 | Subida da Torre (horário marcado de 30 min; mochilas ficam no guarda-volumes grátis do local) | 273 degraus, sem elevador |
+| ~11:45 | Catedral (grátis com senha de horário retirada na bilheteria) e Batistério por fora | — |
+| ~13:00 | Almoço em Pisa | — |
+| ~15:30 → ~16:30 | Pisa Centrale → Firenze SMN · noite livre em Florença | trem regional |
+| **Dom 13/06 — Cinque Terre** | | |
+| ~06:30 → ~09:15 | Firenze SMN → La Spezia Centrale (2h20–3h, geralmente com troca em Pisa) | trem regional; pegar o primeiro — domingo de junho é alta temporada |
+| ~09:30 | Comprar/ativar a Cinque Terre Card Treno no ponto do parque na estação (ou online antes) | cobre os trens entre La Spezia e Levanto e as trilhas |
+| ~09:45 | La Spezia → Riomaggiore (8 min) | trens locais a cada 15–30 min |
+| ~10:15 | Via dell'Amore, Riomaggiore → Manarola (~20 min, plano; incluída no Card desde 2026, com horário marcado) | reservar o horário no site do parque |
+| ~11:30 | Manarola → Vernazza · almoço em Vernazza | trem local |
+| ~14:00 | Trilha Vernazza → Monterosso (~2h, subida forte; opcional) ou trem | trilha incluída no Card |
+| ~16:00 | Praia de Monterosso | — |
+| ~17:30 → ~20:45 | Monterosso → La Spezia → Firenze SMN | trem local + regional |
+| **Seg 14/06** | Café e saída cedo | — |
 
 | Item | Por pessoa (€) | Por pessoa (R$) | Grupo (R$) |
 |---|---|---|---|
@@ -328,23 +365,27 @@ Domingo em meados de junho cai em alta temporada (faixa vermelha) no calendário
 | Trem regional Florença ↔ Pisa, ida e volta (€5–11 por trecho) | 18 | 60 a 132 (méd. 108) | 361 a 793 (méd. 649) |
 | Torre de Pisa, subida com horário (€20; pode ter reajuste) | 20 a 25 | 120 a 150 | 721 a 901 |
 | Trem regional Florença ↔ La Spezia, ida e volta (€15–19 por trecho) | 34 | 180 a 228 (méd. 204) | 1.082 a 1.370 (méd. 1.226) |
-| Cinque Terre Card Treno 1 dia, faixa alta (€32,50 em 2025; ~€35 em 2026) | 35 | 195 a 222 (méd. 210) | 1.172 a 1.334 (méd. 1.262) |
+| Cinque Terre Card Treno 1 dia, faixa alta (inclui Via dell'Amore desde 2026) | 35 | 195 a 222 (méd. 210) | 1.172 a 1.334 (méd. 1.262) |
+| Duomo de Florença, Ponte Vecchio, Piazzale Michelangelo, Catedral de Pisa | grátis | — | — |
 | Alimentação (sex €28 · sáb €30 · dom €35 · café seg €7; faixa €76–130) | 100 | 457 a 781 (méd. 601) | 2.740 a 4.688 (méd. 3.606) |
 | **Total Florença** | | **1.778 a 2.854 (méd. 2.270)** | **10.668 a 17.124 (méd. 13.620)** |
 
-Opcionais em Florença: Galeria Uffizi (~€25–29), subida à cúpula do Duomo (~€30).
+Opcionais em Florença: Galeria Uffizi (~€25–29; fecha às segundas), subida à cúpula do Duomo (~€30).
 
-### Milão (manhã) → Veneza (tarde) → Mestre — seg 14/06, saída ter 15/06 para Munique
+### Milão (manhã) → Veneza (tarde) → Mestre — seg 14/06 (1 noite)
 
-| Horário | Programa | Transporte |
+| Horário | Programa | Transporte / observação |
 |---|---|---|
-| ~07:00 → ~09:00 | Florença → Milão Centrale | Frecciarossa/Italo (1h50) |
-| ~09:15 | Deixar mochilas no guarda-volumes KiPoint (térreo da galeria, aberto 6h–23h) | — |
-| ~09:30 → 12:30 | Duomo de Milão (catedral) e Galleria Vittorio Emanuele II | metrô M3 (amarela) Centrale ↔ Duomo, ~10 min |
-| ~13:00 → ~15:30 | Milão → Veneza Santa Lucia | Frecciarossa/Italo (2h25) |
-| ~15:30 → 21:00 | Grande Canal de vaporetto, Ponte de Rialto, Praça São Marcos | passe ACTV 24h (vale também ônibus e bonde de Mestre) |
-| ~21:30 | Ônibus/bonde até a hospedagem em Mestre | passe ACTV 24h |
-| Ter 15/06 | Trem Mestre → Munique (bloco da Alemanha) | EuroCity |
+| ~07:00 → ~09:00 | Firenze SMN → Milano Centrale (1h55) | Frecciarossa ou Italo |
+| ~09:10 | Mochilas no guarda-volumes KiPoint (térreo da galeria, 6h–23h, €6 por mochila até 5h) | — |
+| ~09:20 | Centrale → Duomo | metrô M3 (amarela), 4 paradas, ~10 min, €2,20 |
+| ~09:30 → 11:30 | Duomo de Milão (catedral + museu €10; terraços opcionais) e Galleria Vittorio Emanuele II | ombros e joelhos cobertos |
+| ~11:45 | Volta à estação e retirada das mochilas | metrô M3 |
+| ~12:30 → ~15:00 | Milano Centrale → Venezia Santa Lucia (2h25) | Frecciarossa ou Italo |
+| ~15:15 | Ativar o passe ACTV 24h · vaporetto linha 1 pelo Grande Canal (~45 min) | passe vale vaporetto, ônibus e bonde de Mestre |
+| ~16:00 → 20:30 | Ponte de Rialto, Praça São Marcos, pôr do sol, jantar | a pé / vaporetto |
+| ~21:00 | Piazzale Roma → Mestre (~15 min) | bonde T1 ou ônibus, incluso no passe |
+| **Ter 15/06** | Saída de Mestre (Munique ou Bernina, conforme decisão) | — |
 
 Taxa de acesso de Veneza em 2027: de 26/03 a 15/08, €5–10 por dia para quem só visita. Quem dorme no município
 (Mestre incluso) fica isento — gerar o QR de isenção no site da prefeitura com a reserva.
@@ -359,17 +400,20 @@ Taxa de acesso de Veneza em 2027: de 26/03 a 15/08, €5–10 por dia para quem 
 | Hospedagem 1 noite em Mestre (€170–265 o grupo) | 28 a 44 (méd. 35) | 170 a 265 (méd. 210) | 1.022 a 1.593 (méd. 1.262) |
 | Taxa de estadia em Mestre (~€1,50–3 por pessoa) | 2,50 | 9 a 18 (méd. 15) | 54 a 108 (méd. 90) |
 | Passe ACTV 24h (vaporetto + ônibus/bonde de Mestre) | 25 | 150 | 901 |
+| Ponte de Rialto, Praça São Marcos | grátis | — | — |
 | Alimentação (seg €40 · café ter €7; faixa €37–57) | 47 | 222 a 343 (méd. 282) | 1.334 a 2.055 (méd. 1.695) |
 | **Total Milão/Veneza** | | **907 a 1.560 (méd. 1.211)** | **5.442 a 9.360 (méd. 7.266)** |
+
+Opcional em Veneza: Basílica de São Marcos (~€10 em sites de revenda; fecha ~17:15, reserva obrigatória).
 
 ### Resumo da Itália (6 adultos)
 
 | Bloco | Por pessoa (méd.) | Grupo (méd.) |
 |---|---|---|
-| Roma (com voo de Zurique) | R$ 1.962 | R$ 11.772 |
+| Roma (com voo de Zurique) | R$ 2.004 | R$ 12.024 |
 | Florença + Pisa + Cinque Terre | R$ 2.270 | R$ 13.620 |
 | Milão + Veneza/Mestre | R$ 1.211 | R$ 7.266 |
-| **Total Itália** | **R$ 5.443 (faixa 4.255 a 6.963)** | **R$ 32.658 (faixa 25.530 a 41.778)** |
+| **Total Itália** | **R$ 5.485 (faixa 4.297 a 7.005)** | **R$ 32.910 (faixa 25.782 a 42.030)** |
 
 ---
 
