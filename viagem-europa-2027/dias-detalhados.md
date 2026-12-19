@@ -237,4 +237,43 @@ Economia em relação às 3 noites: ~R$ 645 por pessoa, ~R$ 3.870 para o grupo (
 Já contado no trecho anterior: Aerobús de chegada (R$ 45 por pessoa).
 Opcionais: Park Güell €18 (R$ 108 por pessoa); torres da Sagrada Família +€10 (R$ 60 por pessoa).
 
-Em aberto: a noite liberada (07/06) — saída de Barcelona passa para segunda 07/06.
+Decidido: a noite liberada vai para Zurique (2 noites: 07 e 08/06), com o Lindt na segunda.
+
+---
+
+## Zurique / Wallisellen — 2 noites (seg 07 e ter 08/06), saída qua 09/06 para Roma
+
+Câmbio CHF 1 ≈ R$ 6,40 · €1 ≈ R$ 6,01. Hospedagem: casa dos amigos (sem custo).
+Transporte local: ZVV reajustou em média 2,7% em 13/12/2026. Os passes diários abaixo são estimativa
+(tabela de 2026 + reajuste); conferir no app ZVV. Wallisellen e o aeroporto ficam na zona 121, o centro de
+Zurique na 110 (conta como 2 zonas) e Kilchberg (Lindt) na 150.
+
+| Dia | Programa | Linhas e horários (quadro 2027, dia útil) |
+|---|---|---|
+| Seg 07/06 | Voo Barcelona → Zurique pela manhã (chegar até ~11:00) | Vueling ou Swiss |
+| | Aeroporto → Wallisellen | Tram 12 Zürich Flughafen, Bahnhof 11:32 → Wallisellen, Bahnhof 11:48 · ou ônibus 759 11:41 → 11:56 · ou IR 13 até Oerlikon + S14 (11:39 → 11:51) |
+| | Almoço, deixar mochilas, trocar roupas da mala grande | — |
+| | Wallisellen → Lindt Home of Chocolate (Kilchberg) | S8 Wallisellen 13:56 → Kilchberg ZH 14:18 (direto, 22 min) · ~10 min a pé ou ônibus até "Kilchberg ZH, Lindt & Sprüngli" |
+| | Lindt (aberto todo dia, ingresso com horário marcado) | ~14:30 → 16:30 |
+| | Kilchberg → Wallisellen | S8 Kilchberg ZH 16:40 → Wallisellen 17:03 · ou S8 17:10 → 17:33 |
+| Ter 08/06 | Dia livre: descanso, lavar roupa, e se quiserem centro antigo de Zurique e beira do lago (Grossmünster, Lindenhof, Bahnhofstrasse) — grátis | S8/S14 Wallisellen ↔ Zürich HB, ~10 min |
+| Qua 09/06 | Wallisellen → aeroporto para o voo a Roma | ônibus 759 06:02 → 06:17 · S14 + IR 13 06:08 → 06:21 · Tram 12 06:10 → 06:26 |
+
+Voo Barcelona → Zurique: Vueling e Swiss voam direto; Swiss tem voo às 06:00. Vueling básica só inclui
+bolsa pequena (40×30×20 cm) — comprar a mala de cabine junto com a passagem. Swiss Economy Light já inclui
+mala de mão, mas costuma ser mais cara (média ~€260 contra ~€140 da Vueling no Kayak).
+
+### Custos (6 adultos)
+
+| Item | Por pessoa (CHF/€) | Por pessoa (R$) | Grupo (R$) |
+|---|---|---|---|
+| Voo Barcelona → Zurique (tarifa €45–130 + mala de cabine €15–40) | €60 a 170 (méd. €105) | 361 a 1.022 (méd. 631) | 2.164 a 6.130 (méd. 3.786) |
+| Passe diário ZVV seg, 4 zonas (cobre aeroporto, Wallisellen e Kilchberg) | ~CHF 17,40 | 111 | 668 |
+| Lindt Home of Chocolate (adulto) | CHF 17 | 109 | 653 |
+| Passe diário ZVV ter, 3 zonas (Wallisellen + centro), se forem ao centro | ~CHF 13,40 | 86 | 515 |
+| Ida ao aeroporto na quarta (bilhete curto) | ~CHF 4 | 26 | 154 |
+| Mercado e lanches (seg + ter + café de qua; faixa CHF 40–80) | CHF 55 | 256 a 512 (méd. 352) | 1.536 a 3.072 (méd. 2.112) |
+| Hospedagem (casa dos amigos) | — | — | — |
+| **Total Zurique (2 noites)** | | **949 a 1.866 (méd. 1.315)** | **5.694 a 11.196 (méd. 7.890)** |
+
+Sem o voo, os gastos na Suíça nesses dois dias ficam em ~CHF 106,80 por pessoa (≈ R$ 684; R$ 4.104 o grupo).
