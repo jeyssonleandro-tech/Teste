@@ -194,34 +194,47 @@ Alternativa: trem (Eurostar até Paris + TGV/Renfe até Barcelona), ~10–11h e 
 
 ---
 
-## Barcelona — 3 noites (sáb 05, dom 06 e seg 07/06), saída ter 08/06 para Zurique
+## Barcelona — 2 noites (sáb 05 e dom 06/06), saída seg 07/06
 
-Câmbio €1 ≈ R$ 6,01. Preços oficiais de 2026; Barcelona reajusta transporte em 4,2% a partir de 01/01/2027
-e a taxa turística municipal sobe ~€1 por ano até 2029.
+Decisão: Barcelona reduzida de 3 para 2 noites, ritmo tranquilo. Câmbio €1 ≈ R$ 6,01.
+Preços oficiais de 2026; transporte de Barcelona sobe 4,2% em 01/01/2027; taxa turística municipal sobe ~€1/ano.
+
+### Prioridade dos lugares (os mais visitados da cidade)
+
+| Prioridade | Lugar | Custo | Tempo | Por quê |
+|---|---|---|---|---|
+| 1 — imperdível | Sagrada Família | €26 | 2h | Lugar mais visitado da cidade (4,7 mi de visitantes em 2023) e foco do grupo |
+| 1 — imperdível | Bairro Gótico + Catedral (por fora) | grátis | 1h30 | Centro histórico, ruas medievais, a pé |
+| 1 — imperdível | Las Ramblas + Mercado da Boqueria | grátis | 1h | Rua mais famosa; a Boqueria fecha aos domingos |
+| 1 — imperdível | Passeig de Gràcia: Casa Batlló e La Pedrera por fora | grátis | 45 min | Fachadas de Gaudí, a caminho da Sagrada Família |
+| 1 — pedido do grupo | Camp Nou por fora + loja do Barça | grátis | 1h30 com deslocamento | Estádio em obras; fachada pode ter tapumes |
+| 2 — se der | Praia da Barceloneta (pôr do sol) | grátis | 1h30 | Descanso no fim do dia |
+| 2 — se der | Park Güell | €18 | 2h + subida | 2º mais visitado (~3 mi/ano), mas exige horário marcado e fica longe |
+| 3 — outra viagem | Casa Batlló / La Pedrera por dentro, Museu Picasso, Montjuïc, Tibidabo | €15–35+ | meio dia | Não cabem num ritmo tranquilo |
+
+### Roteiro (ritmo tranquilo)
 
 | Dia | Programa | Transporte |
 |---|---|---|
-| Sáb 05/06 | Chegada ~13:00 · check-in · Las Ramblas, Mercado da Boqueria, Bairro Gótico, Catedral por fora | Aerobús aeroporto → Plaça Catalunya (~35 min) |
-| Dom 06/06 | Manhã: Barceloneta e Port Vell · tarde: Montjuïc (passeio grátis) ou Park Güell (opcional) | metrô/ônibus (T-casual) |
-| Seg 07/06 | 09:00 Sagrada Família (1º horário) · Passeig de Gràcia (Casa Batlló e La Pedrera por fora) · tarde: Camp Nou por fora + loja do Barça | metrô (T-casual) |
-| Ter 08/06 | Cedo: Aerobús até o aeroporto · voo para Zurique (custo no trecho seguinte) | Aerobús |
-
-Sagrada Família no domingo só abre às 10:30 (missas pela manhã), por isso fica na segunda.
+| Sáb 05/06 | ~13:00 chegada · Aerobús até Plaça Catalunya · check-in · almoço · Las Ramblas · Boqueria (aberta no sábado) · Bairro Gótico e Catedral · jantar em El Born | Aerobús + a pé |
+| Dom 06/06 | Opção A: missa internacional na Sagrada Família às 9:00 (grátis, chegar ~45 min antes; quem assiste à missa não faz a visita turística em seguida). Opção B: visita turística com ingresso a partir das 10:30. Depois: Passeig de Gràcia a pé · almoço · Camp Nou por fora · fim de tarde na Barceloneta | metrô (T-casual) |
+| Seg 07/06 | Café · Aerobús até o aeroporto · voo para Zurique | Aerobús |
 
 ### Custos (6 adultos)
 
 | Item | Por pessoa (€) | Por pessoa (R$) | Grupo (R$) |
 |---|---|---|---|
-| Hospedagem 3 noites, apartamento 3 quartos (€300–480/noite o grupo) | 150 a 240 | 902 a 1.442 (méd. 1.142) | 5.410 a 8.650 (méd. 6.850) |
-| Taxa turística (apartamento ~€10,50–13,50 por pessoa/noite em 2027) | 31,50 a 40,50 | 189 a 243 (méd. 216) | 1.136 a 1.460 (méd. 1.298) |
-| T-casual, 10 viagens zona 1 (€13 em 2026; ~€13,55 em 2027) | 13,55 | 81 | 489 |
-| Aerobús até o aeroporto na terça (€7,45) | 7,45 | 45 | 269 |
-| Alimentação (sáb €25 · dom €32 · seg €32 · café ter €7; faixa €70–123) | 70 a 123 (méd. 96) | 421 a 739 (méd. 577) | 2.524 a 4.435 (méd. 3.462) |
-| Sagrada Família, entrada básica com audioguia no app (oficial) | 26 | 156 | 938 |
-| Camp Nou por fora, loja do Barça, Ramblas, Gótico, Boqueria, Barceloneta, Montjuïc | grátis | — | — |
-| **Total Barcelona** | | **1.794 a 2.706 (méd. 2.217)** | **10.764 a 16.236 (méd. 13.302)** |
+| Hospedagem 2 noites, apartamento 3 quartos (€300–480/noite o grupo) | 100 a 160 | 601 a 962 (méd. 761) | 3.606 a 5.770 (méd. 4.568) |
+| Taxa turística (apartamento ~€10,50–13,50 por pessoa/noite em 2027) | 21 a 27 | 126 a 162 (méd. 144) | 757 a 974 (méd. 865) |
+| T-casual, 10 viagens zona 1 (~€13,55 em 2027) | 13,55 | 81 | 489 |
+| Aerobús até o aeroporto na segunda (€7,45) | 7,45 | 45 | 269 |
+| Alimentação (sáb €25 · dom €32 · café seg €7; faixa €48–81) | 48 a 81 (méd. 64) | 288 a 487 (méd. 385) | 1.731 a 2.921 (méd. 2.308) |
+| Sagrada Família, visita turística (entrada básica com audioguia) | 26 | 156 | 938 |
+| Gótico, Ramblas, Boqueria, Passeig de Gràcia, Camp Nou por fora, Barceloneta | grátis | — | — |
+| **Total Barcelona (2 noites)** | | **1.297 a 1.893 (méd. 1.572)** | **7.782 a 11.358 (méd. 9.432)** |
 
+Economia em relação às 3 noites: ~R$ 645 por pessoa, ~R$ 3.870 para o grupo (valores médios).
 Já contado no trecho anterior: Aerobús de chegada (R$ 45 por pessoa).
-Opcionais: Park Güell €18 (R$ 108 por pessoa, R$ 649 o grupo); torres da Sagrada Família +€10 (R$ 60 por pessoa);
-Casa Batlló por dentro ~€35+ (preço dinâmico).
-Dica: hotel 3★ paga taxa turística menor que apartamento — comparar o preço final com a taxa.
+Opcionais: Park Güell €18 (R$ 108 por pessoa); torres da Sagrada Família +€10 (R$ 60 por pessoa).
+
+Em aberto: a noite liberada (07/06) — saída de Barcelona passa para segunda 07/06.
