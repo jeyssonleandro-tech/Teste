@@ -370,3 +370,57 @@ Taxa de acesso de Veneza em 2027: de 26/03 a 15/08, €5–10 por dia para quem 
 | Florença + Pisa + Cinque Terre | R$ 2.270 | R$ 13.620 |
 | Milão + Veneza/Mestre | R$ 1.211 | R$ 7.266 |
 | **Total Itália** | **R$ 5.443 (faixa 4.255 a 6.963)** | **R$ 32.658 (faixa 25.530 a 41.778)** |
+
+---
+
+## Bernina Express — pedido do grupo, versão mais barata (EM DECISÃO)
+
+O Bernina Express (trem panorâmico da RhB, patrimônio da UNESCO) liga Tirano (Itália) a St. Moritz e Chur (Suíça).
+O preço da viagem é o mesmo dos trens regionais da linha; o que muda é a reserva de assento obrigatória.
+
+**Versão mais barata:** 2ª classe, reservando só o trecho Tirano → St. Moritz (o mais bonito: Passo do Bernina,
+Alp Grüm, viaduto em espiral de Brusio) por ~CHF 32, e seguindo de St. Moritz a Chur e Zurique em trem comum
+(linha do Albula, também UNESCO). Todos os trens do dia cobertos por 1 Spartageskarte (CHF 52–88).
+Reservar Tirano → Chur inteiro no Bernina custa ~CHF 40–44 no verão.
+Ainda mais barato: trens regionais R/RE na mesma linha, sem reserva e com janelas que abrem.
+Confirmar no app SBB se a Spartageskarte cobre o trecho italiano Campocologno–Tirano (rede RhB);
+se não cobrir, é um bilhete curto de poucos francos.
+
+Horários (quadro 2027, inverno): Bernina Express Tirano 10:06 → St. Moritz 12:35 · IR 38 St. Moritz 13:05 → Chur 15:02
+· IC Chur → Zürich HB (~1h15) · S14 até Wallisellen. No verão há mais partidas; confirmar quando sair o quadro de verão.
+Milão → Tirano: trem regional Trenord direto, ~2h30, de hora em hora, €12,50.
+
+### Opção A (recomendada) — Bernina no lugar de Munique, voltando da Itália para a Suíça pelos Alpes
+
+| Dia | Programa | Transporte |
+|---|---|---|
+| Seg 14/06 | Florença → Veneza direto · tarde e noite em Veneza · dorme em Mestre | Frecciarossa/Italo Florença → Venezia Mestre (~2h) · passe ACTV 24h |
+| Ter 15/06 | Mestre → Milão · Duomo de manhã (mochilas no guarda-volumes) · tarde: trem a Tirano · Basílica da Madonna di Tirano · dorme em Tirano | Frecciarossa Mestre → Milão (2h25) · Trenord Milão → Tirano (2h30) |
+| Qua 16/06 | Bernina Express Tirano 10:06 → St. Moritz · trem comum até Chur e Zurique · chegada a Wallisellen ~16:50 | Spartageskarte + reserva Bernina |
+| Qui 17/06 | Voo IB0634 às 07:30 | — |
+
+Munique sai do roteiro. A viagem pela Itália fica sem ida e volta: termina subindo os Alpes até Zurique.
+
+| Item (Opção A, seg 14 a qua 16) | Por pessoa | Grupo (6) |
+|---|---|---|
+| Trem Florença → Veneza Mestre (€20–50, méd. €35) | R$ 210 | R$ 1.262 |
+| Hospedagem em Mestre 1 noite + taxa | R$ 225 | R$ 1.352 |
+| Passe ACTV 24h | R$ 150 | R$ 901 |
+| Trem Mestre → Milão (€19–55, méd. €37) | R$ 222 | R$ 1.334 |
+| Guarda-volumes + metrô + Duomo de Milão (€6 + €4,40 + €10) | R$ 123 | R$ 736 |
+| Trem Trenord Milão → Tirano (€12,50) | R$ 75 | R$ 451 |
+| Hospedagem em Tirano 1 noite (€150–220 o grupo) + taxa (~€1,50) | R$ 189 | R$ 1.136 |
+| Spartageskarte qua 16/06 (CHF 52–88, méd. CHF 68) | R$ 435 | R$ 2.611 |
+| Reserva Bernina Express Tirano → St. Moritz (~CHF 32) | R$ 205 | R$ 1.229 |
+| Alimentação (seg €38 · ter €45 · qua CHF 30) | R$ 691 | R$ 4.147 |
+| **Total seg 14 a qua 16 (Opção A)** | **R$ 2.526** | **R$ 15.156** |
+
+Plano anterior no mesmo período (Milão/Veneza + Munique + volta a Zurique): ~R$ 2.335 por pessoa.
+Diferença: **~R$ 190 a mais por pessoa (~R$ 1.140 o grupo)**, já com o Bernina Express incluído.
+
+### Opção B — manter Munique e fazer o Bernina como bate-volta de Zurique na ter 08/06
+
+Wallisellen ~06:00 → IC Zürich HB 06:38 → Chur 07:52 → Bernina Express Chur 08:17 → Tirano 12:50 →
+volta em trens regionais (Tirano → St. Moritz → Chur → Zurique), chegada ~20:00–21:00.
+Custa ~R$ 650 a mais por pessoa (~R$ 3.900 o grupo): Spartageskarte + reserva + lanche, menos o passe ZVV de terça.
+Contras: ~14 horas de dia, ~11 dentro de trem, e o grupo perde o dia de descanso no meio da viagem.
