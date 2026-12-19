@@ -277,3 +277,96 @@ mala de mão, mas costuma ser mais cara (média ~€260 contra ~€140 da Vuelin
 | **Total Zurique (2 noites)** | | **949 a 1.866 (méd. 1.315)** | **5.694 a 11.196 (méd. 7.890)** |
 
 Sem o voo, os gastos na Suíça nesses dois dias ficam em ~CHF 106,80 por pessoa (≈ R$ 684; R$ 4.104 o grupo).
+
+---
+
+## Itália — qua 09/06 a ter 15/06 (Roma 2 noites, Florença 3 noites, Mestre 1 noite)
+
+Câmbio €1 ≈ R$ 6,01. Preços de 2026 (os de 2027 ainda não saíram), salvo indicação.
+Roteiro mantido como decidido: Vaticano + Coliseu; Florença como base com day trips a Pisa e Cinque Terre;
+Milão pela manhã e Veneza à tarde, dormindo em Mestre.
+
+### Roma — qua 09 e qui 10/06
+
+| Dia | Programa | Transporte |
+|---|---|---|
+| Qua 09/06 | Voo Zurique → Roma Fiumicino pela manhã · check-in · Fontana di Trevi, Panteão, Piazza Navona (a pé) | Swiss ou ITA (incluem mala de mão) · Leonardo Express Fiumicino → Termini (32 min) |
+| Qui 10/06 | Museus Vaticanos + Capela Sistina (manhã) · Basílica de São Pedro (grátis) · Coliseu, Fórum e Palatino (tarde) | metrô (bilhete avulso BIT) |
+| Sex 11/06 | Café e trem para Florença | Frecciarossa/Italo Termini → Firenze SMN (1h30) |
+
+Trem Zurique → Roma (via Milão) leva 6h20–7h e custa ~€97–118: não compensa contra o voo (~1h30).
+
+| Item | Por pessoa (€) | Por pessoa (R$) | Grupo (R$) |
+|---|---|---|---|
+| Voo Zurique → Roma com mala de mão (Swiss/ITA; €60–130) | 85 | 361 a 781 (méd. 511) | 2.164 a 4.688 (méd. 3.065) |
+| Leonardo Express Fiumicino → Termini | 14 | 84 | 505 |
+| Hospedagem 2 noites, apartamento 3 quartos (€230–370/noite o grupo) | 77 a 123 (méd. 100) | 461 a 741 (méd. 601) | 2.765 a 4.447 (méd. 3.606) |
+| Taxa de estadia (aluguel de temporada €5–6 por pessoa/noite) | 10 a 12 | 60 a 72 | 361 a 433 |
+| Metrô/ônibus avulso (~5 viagens × BIT €1,50; pode subir para €2) | 7,50 a 10 | 45 a 60 | 270 a 361 |
+| Museus Vaticanos + Capela Sistina (€20 + €5 reserva online) | 25 | 150 | 901 |
+| Coliseu + Fórum + Palatino (24h; €18, alguns sites citam €25) | 18 a 25 | 108 a 150 | 649 a 901 |
+| Alimentação (qua €25 · qui €33 · café sex €7; faixa €50–85) | 65 | 301 a 511 (méd. 391) | 1.803 a 3.065 (méd. 2.344) |
+| **Total Roma** | | **1.570 a 2.549 (méd. 1.962)** | **9.420 a 15.294 (méd. 11.772)** |
+
+Passe de 48h (€15) não compensa: ~5 viagens avulsas saem pela metade. Basílica de São Pedro é grátis.
+
+### Florença + Pisa + Cinque Terre — sex 11, sáb 12 e dom 13/06
+
+| Dia | Programa | Transporte |
+|---|---|---|
+| Sex 11/06 | Chegada ~10:30 · Duomo (entrada grátis na catedral), Ponte Vecchio, Piazza della Signoria | a pé |
+| Sáb 12/06 | Day trip a Pisa: Torre (horário marcado) e Catedral · volta a Florença à tarde | regional Firenze SMN ↔ Pisa Centrale (~1h) |
+| Dom 13/06 | Day trip a Cinque Terre: primeiro trem, trilha Monterosso–Vernazza, vilas · volta à noite | regional Firenze ↔ La Spezia (2h20–3h) + trens locais com a Cinque Terre Card |
+
+Domingo em meados de junho cai em alta temporada (faixa vermelha) no calendário do parque.
+
+| Item | Por pessoa (€) | Por pessoa (R$) | Grupo (R$) |
+|---|---|---|---|
+| Frecciarossa/Italo Roma → Florença (€22–55) | 38 | 132 a 331 (méd. 228) | 793 a 1.983 (méd. 1.370) |
+| Hospedagem 3 noites, apartamento 3 quartos (€175–300/noite o grupo) | 88 a 150 (méd. 115) | 526 a 902 (méd. 691) | 3.155 a 5.409 (méd. 4.147) |
+| Taxa de estadia (aluguel de temporada €6 por pessoa/noite) | 18 | 108 | 649 |
+| Trem regional Florença ↔ Pisa, ida e volta (€5–11 por trecho) | 18 | 60 a 132 (méd. 108) | 361 a 793 (méd. 649) |
+| Torre de Pisa, subida com horário (€20; pode ter reajuste) | 20 a 25 | 120 a 150 | 721 a 901 |
+| Trem regional Florença ↔ La Spezia, ida e volta (€15–19 por trecho) | 34 | 180 a 228 (méd. 204) | 1.082 a 1.370 (méd. 1.226) |
+| Cinque Terre Card Treno 1 dia, faixa alta (€32,50 em 2025; ~€35 em 2026) | 35 | 195 a 222 (méd. 210) | 1.172 a 1.334 (méd. 1.262) |
+| Alimentação (sex €28 · sáb €30 · dom €35 · café seg €7; faixa €76–130) | 100 | 457 a 781 (méd. 601) | 2.740 a 4.688 (méd. 3.606) |
+| **Total Florença** | | **1.778 a 2.854 (méd. 2.270)** | **10.668 a 17.124 (méd. 13.620)** |
+
+Opcionais em Florença: Galeria Uffizi (~€25–29), subida à cúpula do Duomo (~€30).
+
+### Milão (manhã) → Veneza (tarde) → Mestre — seg 14/06, saída ter 15/06 para Munique
+
+| Horário | Programa | Transporte |
+|---|---|---|
+| ~07:00 → ~09:00 | Florença → Milão Centrale | Frecciarossa/Italo (1h50) |
+| ~09:15 | Deixar mochilas no guarda-volumes KiPoint (térreo da galeria, aberto 6h–23h) | — |
+| ~09:30 → 12:30 | Duomo de Milão (catedral) e Galleria Vittorio Emanuele II | metrô M3 (amarela) Centrale ↔ Duomo, ~10 min |
+| ~13:00 → ~15:30 | Milão → Veneza Santa Lucia | Frecciarossa/Italo (2h25) |
+| ~15:30 → 21:00 | Grande Canal de vaporetto, Ponte de Rialto, Praça São Marcos | passe ACTV 24h (vale também ônibus e bonde de Mestre) |
+| ~21:30 | Ônibus/bonde até a hospedagem em Mestre | passe ACTV 24h |
+| Ter 15/06 | Trem Mestre → Munique (bloco da Alemanha) | EuroCity |
+
+Taxa de acesso de Veneza em 2027: de 26/03 a 15/08, €5–10 por dia para quem só visita. Quem dorme no município
+(Mestre incluso) fica isento — gerar o QR de isenção no site da prefeitura com a reserva.
+
+| Item | Por pessoa (€) | Por pessoa (R$) | Grupo (R$) |
+|---|---|---|---|
+| Frecciarossa/Italo Florença → Milão (€20–55) | 35 | 120 a 331 (méd. 210) | 721 a 1.983 (méd. 1.262) |
+| Guarda-volumes em Milão (KiPoint, €6 por mochila até 5h) | 6 | 36 | 216 |
+| Metrô Milão Centrale ↔ Duomo, ida e volta | 4,40 | 26 | 159 |
+| Duomo de Milão, catedral + museu (terraços: +€12–16,50) | 10 | 60 | 361 |
+| Frecciarossa/Italo Milão → Veneza (€19–55) | 37 | 114 a 331 (méd. 222) | 685 a 1.983 (méd. 1.334) |
+| Hospedagem 1 noite em Mestre (€170–265 o grupo) | 28 a 44 (méd. 35) | 170 a 265 (méd. 210) | 1.022 a 1.593 (méd. 1.262) |
+| Taxa de estadia em Mestre (~€1,50–3 por pessoa) | 2,50 | 9 a 18 (méd. 15) | 54 a 108 (méd. 90) |
+| Passe ACTV 24h (vaporetto + ônibus/bonde de Mestre) | 25 | 150 | 901 |
+| Alimentação (seg €40 · café ter €7; faixa €37–57) | 47 | 222 a 343 (méd. 282) | 1.334 a 2.055 (méd. 1.695) |
+| **Total Milão/Veneza** | | **907 a 1.560 (méd. 1.211)** | **5.442 a 9.360 (méd. 7.266)** |
+
+### Resumo da Itália (6 adultos)
+
+| Bloco | Por pessoa (méd.) | Grupo (méd.) |
+|---|---|---|
+| Roma (com voo de Zurique) | R$ 1.962 | R$ 11.772 |
+| Florença + Pisa + Cinque Terre | R$ 2.270 | R$ 13.620 |
+| Milão + Veneza/Mestre | R$ 1.211 | R$ 7.266 |
+| **Total Itália** | **R$ 5.443 (faixa 4.255 a 6.963)** | **R$ 32.658 (faixa 25.530 a 41.778)** |
